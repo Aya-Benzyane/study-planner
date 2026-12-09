@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Please cite this software if you use it."
+title: "Study Planner"
+authors:
+  - family-names: Benzyane
+    given-names: Aya
+version: 1.0.0
