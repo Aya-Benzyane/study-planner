@@ -19,3 +19,7 @@ See [the Git Handbook][git].
 [git]: https://git-scm.com/docs
 
 For contributor setup, see [the developer guide](docs/development.md).
+
+## Documentation
+
+[Usage guide](docs/usage.md)
