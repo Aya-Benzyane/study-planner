@@ -4,4 +4,11 @@ title: "Study Planner"
 authors:
   - family-names: Benzyane
     given-names: Aya
-version: 1.0.0
+version: 1.0.1
+type: software
+repository-code: https://github.com/Aya-Benzyane/study-planner
+abstract: "Study Planner is a Python command-line program that reads study tasks from a JSON file and displays the task count and titles."
+keywords:
+  - Python
+  - study planning
+  - task management
